@@ -1,6 +1,6 @@
 # Citigo Sales Analysis
 
-End-to-end analysis of a US bike and accessories company's sales (Dec 2010 – Jan 2014): **Python → BigQuery → SQL → Power BI → insights → recommendations**. Built for the Citigo Data Analyst Recruitment Test (Big Project, Huy Data).
+End-to-end analysis of a US bike and accessories company's sales (Dec 2010 – Jan 2014): **Python → BigQuery → SQL → Power BI → insights → recommendations**. Built for the Citigo Data Analyst Recruitment Test (Big Project).
 
 ## Business problem
 Management lacks a clear view of how revenue and profit changed over time and which products, customers and markets drive them. The goal is to find growth drivers and weak spots, and recommend actions to grow revenue and profit in 2014–2015.
@@ -56,6 +56,7 @@ See [`docs/Citigo_Data_Dictionary_Glossary.docx`](docs/Citigo_Data_Dictionary_Gl
 ├── docs/        # presentation, test answers, data dictionary, dashboard PDF
 └── images/      # dashboard screenshots
 ```
+Power BI file: [https://drive.google.com/drive/folders/15Zt0LPvT_gG8K9TCMSZI_okngtXrEDJz?usp=sharing]
 
 ## Tools
 Python, Google BigQuery, SQL, Power BI (DAX), PowerPoint.
